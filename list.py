@@ -22,49 +22,60 @@
 # print(newList)
 
 
-numbers = [10,20,30,30,40,50]
+# numbers = [10,20,30,30,40,50]
 
-numbers.append(30)
+# numbers.append(30)
 
-print(numbers)
+# print(numbers)
 
-numbers.insert(2,23)
+# numbers.insert(2,23)
 
-print(numbers)
+# print(numbers)
 
-numbers.extend([2,23])
+# numbers.extend([2,23])
 
-print(numbers)
+# print(numbers)
 
-numbers.remove(23)
+# numbers.remove(23)
 
-print(numbers)
+# print(numbers)
 
-numbers.pop()
+# numbers.pop()
 
-print(numbers)
+# print(numbers)
 
-numbers.sort()
+# numbers.sort()
 
-print(numbers)
+# print(numbers)
 
-numbers.reverse()
+# numbers.reverse()
 
-print(numbers)
+# print(numbers)
 
-a = numbers.index(30)
+# a = numbers.index(30)
 
-print(a)
+# print(a)
 
-occ = numbers.count(30)
+# occ = numbers.count(30)
 
-print(occ)
+# print(occ)
 
 # numbers.clear()
 
-print(numbers)
+# print(numbers)
 
-cpy = numbers.copy()
-print("hola")
-print(cpy)
+# cpy = numbers.copy()
+# print("hola")
+# print(cpy)
 
+numbers = [10, 20, 30, 40]
+
+# numbers.append(50)
+
+# print(numbers)
+
+# numbers.insert(1,15)
+
+# print(numbers)
+
+numbers.append(60,70,80)
