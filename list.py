@@ -68,7 +68,7 @@
 # print("hola")
 # print(cpy)
 
-numbers = [10, 20, 30, 40]
+numbers = [10, 20, 30, 40, 50, 60, 70, 80]
 
 # numbers.append(50)
 
@@ -78,4 +78,40 @@ numbers = [10, 20, 30, 40]
 
 # print(numbers)
 
-numbers.append(60,70,80)
+# numbers.extend([60,70,80])
+
+# numbers.remove(30)
+
+# numbers.pop()
+
+# numbers.pop(0)
+
+# numbers.sort();
+
+# numbers.sort(reverse=True)
+
+# numbers.reverse()
+
+
+# print(numbers[1:4])
+
+# print(numbers[5:8])
+
+# print(numbers[0:7:2])
+
+# numbers.reverse()
+
+# print(numbers)
+
+# print(30 in numbers)
+
+# print(numbers.count(20))
+
+# print(numbers.index(20))
+
+print(100 in numbers)
+
+
+
+# numbers = [10, 20, 30, 40, 50, 60, 70, 80]
+# print(numbers)

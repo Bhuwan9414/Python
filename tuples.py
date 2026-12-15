@@ -47,3 +47,81 @@
 # a = (7,0,8,0,0,9)
 
 # print(a.count(0))
+
+numbers = (10, 20, 30, 20, 40, 20)
+
+# numbers = ()
+
+# numbers += (10,20.30)
+
+# numbers += (10,20.30, "sadad")
+
+# print(type(numbers))
+
+# print(numbers.count(20))
+
+# print(numbers.index(30))
+
+# print(min(numbers))
+
+# print(sum(numbers))
+
+# user = ("Bhuwan", "Backend Developer", 75000)
+
+# name, role, salary = user
+
+# print(name)
+# print(role)
+# print(salary)
+# print(user)
+
+# numbers = (10, 20, 30, 40)
+
+# newNum = list(numbers)
+
+# newNum[1] = 200
+
+# a = (10, 20, 30)
+# b = (40, 50, 60)
+
+# c = a+b
+
+
+# print(c)
+
+# a = [10, 20, 30]
+# b = a
+
+# b.append(40)
+
+# print(a)
+# print(b)
+
+
+# a = [10, 20, 30]
+# b = a.copy()
+
+# b.append(40)
+
+# print(a)
+# print(b)
+
+# a = (10, 20, 30)
+
+# a = (40, 50, 60)
+
+# print(a)
+
+
+# a = [10, 20, 30]
+
+# result = a.append(40)
+
+# print(result)
+# print(a)
+
+a = (10, 20, [30, 40])
+
+a[2].append(50)
+
+print(a)
