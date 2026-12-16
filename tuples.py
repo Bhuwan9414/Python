@@ -120,8 +120,8 @@ numbers = (10, 20, 30, 20, 40, 20)
 # print(result)
 # print(a)
 
-a = (10, 20, [30, 40])
+# a = (10, 20, [30, 40])
 
-a[2].append(50)
+# a[2].append(50)
 
-print(a)
+# print(a)
