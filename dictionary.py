@@ -1,8 +1,8 @@
-user = {
-"name": "Bhuwan",
-"role": "Backend Developer",
-"salary": 75000
-}
+# user = {
+# "name": "Bhuwan",
+# "role": "Backend Developer",
+# "salary": 75000
+# }
 
 # print(user["name"])
 
@@ -32,8 +32,34 @@ user = {
 
 # user.clear() # removes all entries
 
-print(user.keys())
+# print(user.keys())
 
-print(user.values())
+# print(user.values())
+
+# print(user)
+
+
+# user = {
+#     "name": "Bhuwan",
+#     "skills": ["Node.js", "Python", "SQL"],
+#     "address": {
+#         "city": "Udaipur",
+#         "state": "Rajasthan"
+#     }
+# }
+
+# print(user["skills"][0])
+# # Node.js
+
+# print(user["address"]["city"])
+# # Udaipur
+
+
+user = {
+    "name": "Bhuwan",
+    "age": 24,
+    "age": 25
+}
 
 print(user)
+
