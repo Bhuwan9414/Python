@@ -89,19 +89,120 @@
 #     print("dev does not exist")
 
 
-user = {
-    "name": "Bhuwan",
-    "skills": ["Node.js", "Python", "SQL"],
-    "address": {
-        "city": "Udaipur",
-        "state": "Rajasthan"
-    }
+# user = {
+#     "name": "Bhuwan",
+#     "skills": ["Node.js", "Python", "SQL"],
+#     "address": {
+#         "city": "Udaipur",
+#         "state": "Rajasthan"
+#     }
+# }
+
+# print(user["skills"][1])
+# user["address"]["city"] = "jaipur"
+# user["skills"].append("typescript")
+# user["address"]["pincode"] = 313001
+
+
+
+# print(user)
+
+
+# personal = {
+#     "name": "Bhuwan",
+#     "age": 24
+# }
+
+# professional = {
+#     "role": "Backend Developer",
+#     "experience": 1
+# }
+
+# a = personal | professional
+
+# print(a)
+
+
+# users = [
+#     {"id": 1, "name": "Alex", "age": 25},
+#     {"id": 2, "name": "John", "age": 28},
+#     {"id": 3, "name": "David", "age": 22}
+# ]
+
+# print(users[1]["name"])
+# users[2]["age"] = 23
+
+# users.append({
+#     "id": 4, "name": "bhuwan", "age": 22
+# })
+
+# users.pop(0)
+
+# print(users)
+
+
+# marks = {
+#     "Maths": 90,
+#     "English": 85,
+#     "Science": 95,
+#     "Computer": 98
+# }
+
+# print(sum(marks.values()))
+
+# print(sum(marks.values()) / len(marks))
+
+# print(max(marks.values()))
+
+# print(min(marks.values()))
+
+# response = {
+#     "success": True,
+#     "data": {
+#         "id": 101,
+#         "name": "Bhuwan",
+#         "email": "bhuwan@example.com",
+#         "password": "hashed_password",
+#         "role": "user"
+#     }
+# }
+
+# data = {
+#     "name": "Alex",
+#     "age": 24,
+#     "age": 30
+# }
+
+# print(data)
+# print(len(data))
+
+# a = {"name": "Alex", "age": 24}
+
+# b = a
+
+# b["age"] = 30
+
+# print(a)
+# print(b)
+
+# a = {"name": "Alex", "age": 24}
+
+# b = a.copy()
+
+# b["age"] = 30
+
+# print(a)
+# print(b)
+
+
+a = {
+    "name": "Alex",
+    "skills": ["Python", "SQL"]
 }
 
-print(user["skills"][1])
-user["address"]["city"] = "jaipur"
-user["skills"].append("typescript")
-user["address"]["pincode"] = 313001
+b = a.copy()
 
+b["skills"].append("Node.js")
 
-print(user)
+print(a)
+print(b)
