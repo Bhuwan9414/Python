@@ -5,10 +5,10 @@
 # for num in newList:
 #     print(num)
 
-user = {
-    "name" : "Bhuwan",
-    "role" : "dev"
-}
+# user = {
+#     "name" : "Bhuwan",
+#     "role" : "dev"
+# }
 
 # for key, value in user.items():
 #     print(key, value)

@@ -132,7 +132,114 @@
 #     print(i)
 #     i-=1
 
-n = 5    
-i = 1
+# n = 5    
+# res = 1
 
-while(n)
+# while n>0:
+#     res *= n
+#     n-=1
+
+# print(res)
+
+# number = 12345
+# summ = 0
+
+# while number>0:
+#     digit = number % 10
+#     summ += digit
+#     number = number // 10
+# print(summ)
+
+# currentPass = "bhuwan123"
+
+# a = input("Enter your password")
+# print(a)
+# # isCorrect = False
+
+# while a != currentPass:
+#     a=input("enter correct password")
+
+# print("login successfull")
+
+# numbers = [10, -1, 30, -5, 40, -10]
+
+# for i in numbers:
+#     if i<0:
+#         break;
+
+# print(i)
+
+# for i in range(1,21):
+#     if i % 3 == 0:
+#         continue
+#     print(i)
+
+# correctPass = "bhuwan123"
+# cnt = 0
+# # a = input("Enter your password")
+# # cnt+=1
+
+# while cnt<3:
+#         a = input("Enter your password : ")
+#         cnt+=1
+#         if a == correctPass:
+#             print("login success")
+#             break
+#         else:
+#             print("incorrect password")
+
+# if cnt == 3 and a!=correctPass:
+#         print("Max attempt reached")
+
+
+# users = [
+#     {"name": "Alex", "isActive": True},
+#     {"name": "John", "isActive": False},
+#     {"name": "David", "isActive": True},
+#     {"name": "Sam", "isActive": False}
+# ]
+
+# activeUsers = []
+
+# for i in users:
+#     if i["isActive"] == True:
+#         activeUsers.append(i["name"])
+
+# print(activeUsers)
+
+
+# users = [
+#     {"id": 101, "name": "Alex"},
+#     {"id": 102, "name": "John"},
+#     {"id": 103, "name": "David"}
+# ]
+
+# search_id = 10232
+# found = False
+# for i in users:
+#     if i["id"] == search_id:
+#         print(i)
+#         found = True
+#         break
+
+# if found == False:
+#     print("user not found")
+
+
+slots = [
+    {"time": "09:00", "isBooked": True},
+    {"time": "09:30", "isBooked": False},
+    {"time": "10:00", "isBooked": True},
+    {"time": "10:30", "isBooked": False},
+    {"time": "11:00", "isBooked": False}
+]
+
+availableSlots = []
+cnt = 0
+for i in slots:
+    if i["isBooked"] == False:
+        availableSlots.append(i["time"])
+        cnt+=1
+
+print(availableSlots)
+print(cnt)
