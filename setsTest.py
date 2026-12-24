@@ -102,9 +102,9 @@
 # print(even)
 # print(odd)
 
-numbers = [1, 2, 2, 3, 3, 3, 4, 4, 5]
+# numbers = [1, 2, 2, 3, 3, 3, 4, 4, 5]
 
-freq = {}
+# freq = {}
 
 # print(type(freq))
 
@@ -120,7 +120,19 @@ freq = {}
 
 # reverse a string
 
-text = "bhuwan"
+# text = "bhuwan"
 
-for i in range[6,0,-1]:
-    print(i)
+# for i in range(6,0,-1):
+#     print(i)
+    
+    
+# i = 10
+
+# while i>0:
+#     print(i)
+#     i-=1
+
+n = 5    
+i = 1
+
+while(n)
